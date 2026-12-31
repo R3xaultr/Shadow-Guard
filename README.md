@@ -18,6 +18,7 @@ Repoyu indirin ve klasöre girin:
 ```bash
 git clone https://github.com/R3xaultr/Shadow-Guard.git
 cd Shadow-Guard
+cd ShadowGuard
 ```
 
 Gereksinimleri kurun (Windows kullanıcıları için `windows-curses` otomatik kurulur, Linux/macOS'ta ek kurulum gerekmez):
