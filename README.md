@@ -16,7 +16,7 @@
 
 Repoyu indirin ve klasöre girin:
 ```bash
-git clone https://github.com/R3xaultr/Shadow-Guard/tree/main
+git clone https://github.com/R3xaultr/Shadow-Guard.git
 cd ShadowGuard
 ```
 
